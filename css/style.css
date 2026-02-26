@@ -1,0 +1,362 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+CU+Guides&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0px;
+  padding: 0px;
+  list-style: none;
+  text-decoration: none;
+  font-family: Roboto;
+}
+
+body {
+  background-color: #eeeeee;
+}
+
+.global {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.container-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.header {
+  margin-bottom: 30px;
+}
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.menu a {
+  color: #0e333d;
+  padding: 15px 20px;
+}
+
+.container-secUm {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  margin-bottom: 100px;
+  gap: 40px;
+}
+
+.imgSecUm img {
+  max-width: 100%;
+}
+
+.secUmTexto {
+  padding: 0px 10px;
+}
+
+.secUmTexto h1 {
+  font-size: 50px;
+  background-image: linear-gradient(to top, #195e70, #0e333d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.secUmTexto p {
+  font-size: 20px;
+  max-width: 50ch;
+  line-height: 1.2;
+}
+
+.botaoSecUm a {
+  color: #fff;
+}
+
+.botaoSecUm {
+  padding: 15px 50px;
+  background-color: #0e333d;
+  margin-top: 20px;
+  justify-self: left;
+  border-radius: 50px;
+  position: relative;
+}
+
+.botaoSecUm::after {
+  content: '';
+  width: 400px;
+  border-radius: 20px;
+  height: 50px;
+  background: linear-gradient(to left, #6f7e83, #fff);
+  position: absolute;
+  top: 0px;
+  z-index: -1;
+}
+
+.imgSecUm img {
+  border-radius: 50px;
+}
+
+.container-SecDois {
+  padding: 20px;
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 120px;
+}
+
+.imgSecDois img {
+  max-width: 100%;
+  border-radius: 50px;
+}
+
+.SecDoisTexto h2 {
+  font-size: 50px;
+  background-image: linear-gradient(to top, #195e70, #0e333d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.SecDoisTexto p {
+  font-size: 20px;
+  max-width: 50ch;
+  line-height: 1.2;
+}
+
+.botaoSecDois a {
+  color: #fff;
+  font-family: Roboto;
+}
+.botaoSecDois {
+  padding: 15px 50px;
+  background-color: #0e333d;
+  margin-top: 20px;
+  justify-self: left;
+  border-radius: 50px;
+  position: relative;
+}
+
+.container-SecTres {
+  padding: 20px;
+}
+
+.container-SecTres > h2 {
+  font-size: 50px;
+  background-image: linear-gradient(to top, #195e70, #0e333d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  line-height: 1.1;
+  margin-bottom: 40px;
+}
+
+.ItemSecTres {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: center;
+  gap: 50px 20px;
+}
+
+.imgSecTresA img,
+.imgSecTresB img {
+  border-radius: 20px;
+}
+
+.SecTresTextoA h2,
+.SecTresTextoB h2 {
+  font-size: 40px;
+  background-image: linear-gradient(to top, #195e70, #0e333d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.sectionQuatro a {
+  color: #fff;
+}
+
+.padd {
+  padding: 20px;
+}
+
+.sectionQuatro {
+  margin: 100px auto;
+  text-align: center;
+  height: 400px;
+  background: linear-gradient(to top, #195e70, #0e333d);
+  border-radius: 50px;
+  color: #fff;
+  display: grid;
+  justify-content: center;
+  align-content: center;
+  gap: 20px;
+}
+
+.sectionQuatro h2 {
+  font-size: 40px;
+}
+
+.sectionQuatro p {
+  font-size: 20px;
+  max-width: 55ch;
+  text-align: center;
+  font-weight: 300;
+}
+
+.sectionQuatro a {
+  justify-self: center;
+  padding: 20px 40px;
+  color: #000;
+  background-color: #fff;
+  border-radius: 40px;
+  width: 200px;
+}
+
+.footer {
+  background-color: #18596b;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px 20px;
+  border-bottom: 1px solid #fff;
+}
+
+.menuFooter {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.menuFooter li {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.menuFooter li a {
+  color: #fff;
+  font-weight: 300;
+  font-size: 14px;
+}
+
+.menuFooter li h2 {
+  color: #fff;
+  font-size: 14px;
+}
+
+.footerLeft p {
+  margin-top: 18px;
+  color: #fff;
+  max-width: 24ch;
+  font-weight: 300;
+}
+
+.copy {
+  color: #fff;
+  margin-top: 20px;
+  text-align: center;
+  padding-bottom: 40px;
+}
+
+@media (max-width: 1250px) {
+  .secUmTexto h1 {
+    font-size: 40px;
+  }
+
+  .SecDoisTexto h2 {
+    font-size: 40px;
+  }
+
+  .container-SecTres h2,
+  .SecTresTextoA h2,
+  .SecTresTextoB h2 {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 1020px) {
+  .secUmTexto h1 {
+    font-size: 39px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .botaoSecUm::after {
+    width: 300px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .botaoSecUm::after {
+    display: none;
+  }
+
+  .secUmTexto h1 {
+    font-size: 33px;
+  }
+
+  .secUmTexto p {
+    font-size: 18px;
+  }
+
+  .SecDoisTexto h2 {
+    font-size: 33px;
+  }
+
+  .SecDoisTexto p {
+    font-size: 18px;
+  }
+
+  .container-SecTres h2,
+  .SecTresTextoA h2,
+  .SecTresTextoB h2 {
+    font-size: 33px;
+  }
+}
+
+@media (max-width: 850px){
+  .menu {
+    display: none;
+  }
+
+  .container-secUm {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .secUmTexto{
+    text-align: center;
+    justify-content: center;
+  }
+  
+  .SecDoisTexto {
+    text-align: center;
+    justify-items: center;
+  }
+
+  .botaoSecUm a {
+    justify-self: center;
+  }
+
+  .imgSecUm{
+    grid-row: 1;
+  }
+}
